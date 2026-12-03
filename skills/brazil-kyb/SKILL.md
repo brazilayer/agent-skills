@@ -74,4 +74,4 @@ fetch https://api.brazilayer.com/v1/empresa/enriquecer/00000000000191
 - `404`: the CNPJ is not in the registry (it may be brand new or invalid).
 
 Docs: https://api.brazilayer.com/docs · terms: https://api.brazilayer.com/termos ·
-ratings of this and every x402 service: https://agenteconomy.report/s/api.brazilayer.com
+ratings of this and the other x402 services agents pay: https://agenteconomy.report/s/api.brazilayer.com
